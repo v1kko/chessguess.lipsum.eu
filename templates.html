@@ -1,0 +1,148 @@
+<template id="chesspiece">
+    <style>  
+        .chessimg {
+            height: 100%;
+            width: 100%;
+            object-fit: contain;
+            outline:none;
+            overflow:hidden;
+            touch-action: none;
+        }
+        </style>
+</template>
+
+
+<template id="king">
+    <img height=75% draggable="false" class="chessimg" src="./images/king.svg" alt="king"/>
+</template>
+<template id="queen">
+    <img height=75% draggable="false" class="chessimg" src="./images/queen.svg" alt="queen"/>
+</template>
+<template id="rook">
+    <img height=75% draggable="false" class="chessimg" src="./images/rook.svg" alt="rook"/>
+</template>
+<template id="knight">
+    <img height=75% draggable="false" class="chessimg" src="./images/knight.svg" alt="knight" />
+</template>
+<template id="bisshop">
+    <img height=75% draggable="false" class="chessimg" src="./images/bisshop.svg" alt="bisshop" />
+</template>
+
+<template id="chessboard">
+    <style>
+    .chessboard {
+        display: flex;
+        box-sizing: border-box;
+        padding: 0.4em;
+        overflow:hidden;
+        box-shadow: inset 0 0 0 0.4em black;
+        flex-direction: column;
+        height: 100%;
+        aspect-ratio: 1;
+        border-radius: 0.3em;
+    }
+
+ 
+    .row {
+        display: flex;
+    }
+    .even {
+        background-color:bisque;
+    }
+    .uneven {
+        background-color: #b88b4a;
+    } 
+    .chessfield {
+            border: solid transparent;
+            flex-basis:100%;
+            aspect-ratio: 1;
+            display: block;
+            justify-content: center;
+            align-items: center;
+    } 
+    .selected {
+            border: solid royalblue;
+    }  
+    .possible {
+        border: solid yellowgreen;
+    }
+    .boardcontainer {
+        display: flex;
+        justify-content: center;
+        padding: 1%;
+    }
+    .sidebar {
+        width: 0%;
+    }
+    .transparent {
+        background-color: transparent;
+        visibility: hidden;
+    }
+    </style>
+</template>
+<template id="chessfield">
+    <style>  
+    .chesspiece {
+        flex-basis:100%;
+        display: flex;
+    }
+    </style>
+</template>
+
+<template id="info">
+    <style>
+        .info { 
+             display: flex;
+             flex-direction: column;
+             justify-content: space-around;
+             height: 100%;
+         }
+         #moves {
+             font-size: 1.5em;
+         }
+     </style>
+     <div class="info">
+         <div id="moves">
+            Moves: 0
+         </div>
+     </div>
+</template>
+
+<template id="bottombar">
+    <style>
+        .bottombar {
+            display: flex;
+            justify-content: center;
+            height: 11dvh;
+            width: 100%;
+        }
+    </style>
+    <div class="bottombar">
+        <bottom-flop></bottom-flop>
+    </div>
+    <div class="bottombar">
+        <bottom-turnclock></bottom-turnclock>
+        <bottom-flip></bottom-flip>
+        <bottom-turnanticlock></bottom-turnanticlock>
+    </div>
+</template>
+
+<template id="bottombutton">
+    <style>
+        .bottombutton {
+            aspect-ratio: 1;
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+        }
+        #buttonimg {
+            height: 100%;
+            aspect-ratio: 1;
+            background-color: orange;
+            border-radius: 30%;
+        }
+    </style>
+    <div class="bottombutton">
+        <img id="buttonimg" />
+    </div>
+</template>

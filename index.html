@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <script src="pieces.js" defer></script>
+    <script src="chessfield.js" defer></script>
+    <script src="board.js" defer></script>
+    <script src="buttons.js" defer></script>
+    <script src="info.js" defer></script>
+    <script src="game.js" defer></script>
+    <script src="main.js" defer></script>
+    <title>Ⓣ Ⓦ Ⓘ Ⓢ Ⓣ</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <div id='container'>
+      <div id="title">
+        <div class="bw letter">
+          <svg class="svgletter" viewBox="0 0 20 20">
+            <text x="25%" y="75%" width="100%" heigth="100%" fill="white">T</text>
+          </svg>
+        </div>
+        <div class="bw letter">
+          <svg class="svgletter" viewBox="0 0 20 20">
+            <text x="13%" y="75%" width="100%" heigth="100%" fill="white">W</text>
+          </svg>
+        </div>
+        <div class="wb letter">
+          <svg class="svgletter" viewBox="0 0 20 20">
+            <text x="40%" y="75%" width="100%" heigth="100%">I</text>
+          </svg>
+        </div><div class="bw letter">
+          <svg class="svgletter" viewBox="0 0 20 20">
+            <text x="25%" y="75%" width="100%" heigth="100%" fill="white">S</text>
+          </svg>
+        </div>
+        <div class="bw letter">
+          <svg class="svgletter" viewBox="0 0 20 20">
+            <text x="25%" y="75%" width="100%" heigth="100%" fill="white">T</text>
+          </svg>
+        </div>
+      </div>
+      <div id="container2">
+        <info-component></info-component>
+      <chess-board></chess-board>
+      <chess-boardeditable></chess-boardeditable>
+      </div>
+      <bottom-bar></bottom-bar>
+    </div>
+  </body>
+</html>
